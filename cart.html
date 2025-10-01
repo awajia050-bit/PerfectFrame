@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Perfect Frame — Beauty & Fragrances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+
+</head>
+<body>
+  <header class="topbar">
+  <div class="container flex between center">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.jpg" alt="Perfect Frame logo" class="logo"/>
+      <span>Perfect Frame</span>
+    </a>
+    <form class="search" onsubmit="return App.searchRedirect(this)">
+      <input name="q" placeholder="ابحث عن عطر، مكياج، عناية..." />
+      <button type="submit" class="btn">Search</button>
+    </form>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" id="nav-login">Login</a>
+      <a href="profile.html" id="nav-profile" class="hidden">My Account</a>
+      <a href="cart.html" class="cart-link">
+        Cart <span class="badge" id="nav-cart-count">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container mt-20">
+    <h2 class="section-title">Your Cart</h2>
+    <div id="cart-container" class="cart-layout">
+      <section class="cart-items" id="cart-items"></section>
+      <aside class="cart-summary card">
+        <h4>Order Summary</h4>
+        <div class="row between"><span>Subtotal</span><strong id="subtotal">0 SAR</strong></div>
+        <div class="row between"><span>Shipping</span><span id="shipping">Free</span></div>
+        <div class="row between"><span>VAT (15%)</span><span id="vat">0 SAR</span></div>
+        <div class="row between total"><span>Total</span><strong id="total">0 SAR</strong></div>
+        <button class="btn btn-primary" onclick="App.checkout()">Checkout</button>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer">
+  <div class="container grid-4">
+    <section>
+      <h4>Perfect Frame</h4>
+      <p>Premium beauty, skincare, haircare, and fragrances. Curated with love.</p>
+    </section>
+    <section>
+      <h4>Customer Care</h4>
+      <ul>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="about.html#shipping">Shipping & Returns</a></li>
+        <li><a href="about.html#faq">FAQ</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Account</h4>
+      <ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="profile.html">Orders</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Newsletter</h4>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Your email"/>
+        <button class="btn">Subscribe</button>
+      </form>
+    </section>
+  </div>
+  <div class="subfooter">© <span id="year"></span> Perfect Frame — All rights reserved.</div>
+</footer>
+
+</body>
+</html>

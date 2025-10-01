@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Perfect Frame — Beauty & Fragrances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+
+</head>
+<body>
+  <header class="topbar">
+  <div class="container flex between center">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.jpg" alt="Perfect Frame logo" class="logo"/>
+      <span>Perfect Frame</span>
+    </a>
+    <form class="search" onsubmit="return App.searchRedirect(this)">
+      <input name="q" placeholder="Search about parfume, makeup, care .." />
+      <button type="submit" class="btn">Search</button>
+    </form>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" id="nav-login">Login</a>
+      
+      <a href="profile.html" id="nav-profile" class="hidden">My Account</a>
+      <a href="admin.html">Manager</a>
+      <a href="cart.html" class="cart-link">
+        Cart <span class="badge" id="nav-cart-count">0</span>
+      </a>
+      
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Beauty for every shade of you</h1>
+        <p>Shop the latest makeup, skincare, haircare & fragrances.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary">Shop New Arrivals</a>
+          <a href="shop.html?cat=fragrance" class="btn outline">Explore Fragrances</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-40">
+      <h2 class="section-title">Trending Now</h2>
+      <div id="trending-grid" class="product-grid"></div>
+    </section>
+
+    <section class="banner container mt-40">
+      <div class="banner-card">
+        <div>
+          <h3>Up to 30% Off</h3>
+          <p>Skincare essentials selected by our experts.</p>
+          <a href="shop.html?cat=skincare" class="btn small">Shop Skincare</a>
+        </div>
+      </div>
+      <div class="banner-card secondary">
+        <div>
+          <h3>Exclusive Sets</h3>
+          <p>Gift-ready bundles you won't find elsewhere.</p>
+          <a href="shop.html?tag=exclusive" class="btn small outline">View Sets</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+  <div class="container grid-4">
+    <section>
+      <h4>Perfect Frame</h4>
+      <p>Premium beauty, skincare, haircare, and fragrances. Curated with love.</p>
+    </section>
+    <section>
+      <h4>Customer Care</h4>
+      <ul>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="about.html#shipping">Shipping & Returns</a></li>
+        <li><a href="about.html#faq">FAQ</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Account</h4>
+      <ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="profile.html">Orders</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Newsletter</h4>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Your email"/>
+        <button class="btn">Subscribe</button>
+      </form>
+    </section>
+  </div>
+  <div class="subfooter">© <span id="year"></span> Perfect Frame — All rights reserved.</div>
+</footer>
+
+</body>
+</html>

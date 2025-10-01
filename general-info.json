@@ -1,0 +1,14 @@
+{
+  "project_name": "Perfect Frame — Sephora-Style E‑Commerce Demo",
+  "purpose": "E‑commerce demo storefront for beauty products (no backend)",
+  "target_audience": "Beauty shoppers in KSA/GCC; Arabic/English speakers",
+  "features": [
+    "Sephora‑inspired UI/UX (dark, premium)",
+    "Catalog with filters, search & sort",
+    "Product detail with reviews",
+    "Cart + checkout simulation",
+    "Login/Register/Profile (localStorage)",
+    "Wishlist, Orders, Newsletter (simulated)",
+    "Admin (content manager) to add/update products locally"
+  ]
+}

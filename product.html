@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Perfect Frame — Beauty & Fragrances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+
+</head>
+<body>
+  <header class="topbar">
+  <div class="container flex between center">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.jpg" alt="Perfect Frame logo" class="logo"/>
+      <span>Perfect Frame</span>
+    </a>
+    <form class="search" onsubmit="return App.searchRedirect(this)">
+      <input name="q" placeholder="Search about parfume, makeup or anything .." />
+      <button type="submit" class="btn">Search</button>
+    </form>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" id="nav-login">Login</a>
+      <a href="profile.html" id="nav-profile" class="hidden">My Account</a>
+      <a href="cart.html" class="cart-link">
+        Cart <span class="badge" id="nav-cart-count">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container mt-20" id="product-page">
+    <div class="product-detail">
+      <div class="gallery">
+        <img id="prod-image" src="" alt="product image"/>
+      </div>
+      <div class="info">
+        <h1 id="prod-name"></h1>
+        <div class="rating" id="prod-rating"></div>
+        <div class="price">
+          <span id="prod-price"></span>
+          <span class="compare" id="prod-compare"></span>
+        </div>
+        <p id="prod-desc" class="muted"></p>
+        <div class="actions">
+          <label>Quantity</label>
+          <input id="qty" type="number" min="1" value="1"/>
+          <button class="btn btn-primary" onclick="App.addToCartFromDetail()">Add to cart</button>
+          <button class="btn outline" onclick="App.toggleWishlist()">♡ Wishlist</button>
+        </div>
+        <div class="small muted">Category: <span id="prod-cat"></span> • Tags: <span id="prod-tags"></span></div>
+      </div>
+    </div>
+    <section class="mt-40">
+      <h3>Reviews</h3>
+      <div id="reviews"></div>
+      <div id="review-form" class="card mt-10">
+        <h4>Add a review</h4>
+        <form onsubmit="return App.submitReview(this)">
+          <select name="rating" required>
+            <option value="">Rating</option>
+            <option value="5">5</option>
+            <option value="4">4</option>
+            <option value="3">3</option>
+            <option value="2">2</option>
+            <option value="1">1</option>
+          </select>
+          <input name="title" placeholder="Title" required />
+          <textarea name="body" placeholder="Write your review..." required></textarea>
+          <button class="btn small">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+  <div class="container grid-4">
+    <section>
+      <h4>Perfect Frame</h4>
+      <p>Premium beauty, skincare, haircare, and fragrances. Curated with love.</p>
+    </section>
+    <section>
+      <h4>Customer Care</h4>
+      <ul>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="about.html#shipping">Shipping & Returns</a></li>
+        <li><a href="about.html#faq">FAQ</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Account</h4>
+      <ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="profile.html">Orders</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Newsletter</h4>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Your email"/>
+        <button class="btn">Subscribe</button>
+      </form>
+    </section>
+  </div>
+  <div class="subfooter">© <span id="year"></span> Perfect Frame — All rights reserved.</div>
+</footer>
+
+</body>
+</html>
